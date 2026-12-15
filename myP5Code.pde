@@ -11,11 +11,19 @@ void draw(){
   strokeWeight(3);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
+
+  //snowman
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
   
+  //tophat
+  rect(175,45, 50,50)
+  rect(165,85,70,10)
 
+  //tie
+  rect(195,155,10,80)
+  trangle(20,30,20,50,60)
 }
 
 //🟡Extra FUN Features Ms. Hall Added
